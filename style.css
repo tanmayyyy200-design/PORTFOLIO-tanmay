@@ -1,0 +1,326 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: radial-gradient(circle at top, #1e293b, #020617);
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ✨ Animated Background Glow */
+body::before {
+  content: "";
+  position: fixed;
+  width: 600px;
+  height: 600px;
+  background: #38bdf8;
+  filter: blur(200px);
+  top: -100px;
+  left: -100px;
+  opacity: 0.4;
+  animation: moveGlow 10s infinite alternate;
+}
+
+@keyframes moveGlow {
+  0% { transform: translate(0,0); }
+  100% { transform: translate(200px,200px); }
+}
+
+/* NAVBAR */
+header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  position: sticky;
+  top: 0;
+  background: rgba(0,0,0,0.4);
+  backdrop-filter: blur(15px);
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* Nav Links */
+nav a {
+  margin-left: 25px;
+  color: white;
+  text-decoration: none;
+  position: relative;
+  transition: 0.3s;
+}
+
+nav a::after {
+  content: "";
+  height: 2px;
+  width: 0%;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  position: absolute;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+nav a:hover::after {
+  width: 100%;
+}
+
+/* HERO */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 55px;
+  font-weight: 700;
+}
+
+.hero span {
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.hero p {
+  opacity: 0.8;
+}
+
+/* ✨ Fancy Button */
+button {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: none;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.4s;
+  box-shadow: 0 0 20px rgba(56,189,248,0.5);
+}
+
+button:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 40px rgba(56,189,248,0.9);
+}
+
+/* SECTION */
+section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  font-size: 32px;
+  margin-bottom: 40px;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+/* 🌫 Glass Cards */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.card {
+  width: 230px;
+  padding: 25px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(255,255,255,0.1);
+  transition: 0.4s;
+  position: relative;
+  overflow: hidden;
+}
+
+/* ✨ Glow border animation */
+.card::before {
+  content: "";
+  position: absolute;
+  width: 150%;
+  height: 150%;
+  background: linear-gradient(45deg, transparent, #38bdf8, transparent);
+  top: -50%;
+  left: -50%;
+  transform: rotate(25deg);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  opacity: 1;
+  animation: glowMove 2s linear infinite;
+}
+
+@keyframes glowMove {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Hover */
+.card:hover {
+  transform: translateY(-15px) scale(1.07);
+  background: rgba(56,189,248,0.15);
+  box-shadow: 0 15px 40px rgba(0,0,0,0.5);
+}
+
+/* Glass Section */
+.glass {
+  max-width: 900px;
+  margin: auto;
+  padding: 50px;
+  border-radius: 20px;
+  background: rgba(255,255,255,0.05);
+  backdrop-filter: blur(20px);
+  box-shadow: 0 0 40px rgba(0,0,0,0.4);
+}
+
+/* ✨ Typing */
+.typing {
+  font-size: 22px;
+  color: #38bdf8;
+  min-height: 30px;
+}
+
+/* FOOTER */
+footer {
+  padding: 20px;
+  text-align: center;
+  background: #020617;
+  margin-top: 50px;
+}
+
+/* 📱 Responsive */
+@media(max-width: 768px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .card {
+    width: 90%;
+  }
+}
+
+/* 🌌 Particles */
+#tsparticles {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* 📊 Skill Bars */
+.skill {
+  width: 60%;
+  margin: 20px auto;
+  text-align: left;
+}
+
+.skill p {
+  margin-bottom: 5px;
+}
+
+.bar {
+  background: rgba(255,255,255,0.1);
+  height: 10px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bar span {
+  display: block;
+  height: 100%;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  animation: loadBar 2s ease;
+}
+
+@keyframes loadBar {
+  from { width: 0; }
+}
+
+/* 📄 Resume Button */
+.resume-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 12px 25px;
+  border-radius: 25px;
+  background: linear-gradient(45deg, #38bdf8, #818cf8);
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.resume-btn:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 20px #38bdf8;
+}
+
+/* HAMBURGER MENU */
+.menu-toggle {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* MOBILE VIEW */
+@media (max-width: 768px) {
+
+  .menu-toggle {
+    display: block;
+  }
+
+  nav {
+    position: absolute;
+    top: 70px;
+    right: -100%;
+    width: 200px;
+    background: rgba(0,0,0,0.9);
+    backdrop-filter: blur(10px);
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+    transition: 0.4s;
+    border-radius: 10px;
+  }
+
+  nav a {
+    margin: 15px 0;
+  }
+
+  nav.active {
+    right: 20px;
+  }
+}

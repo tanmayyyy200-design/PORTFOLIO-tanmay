@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Tanmay Sharma Portfolio</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="style.css">
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
+</head>
+
+<body>
+
+<div id="tsparticles"></div>
+
+<header>
+  <h2 class="logo">Tanmay</h2>
+
+  <div class="menu-toggle" onclick="toggleMenu()">☰</div>
+
+  <nav id="navLinks">
+    <a href="#home">Home</a>
+    <a href="#education">Education</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#extra">Extra</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1 data-aos="fade-up">Tanmay <span>Sharma</span></h1>
+  <p class="typing"></p>
+  <p>📍 Hathras, Uttar Pradesh</p>
+  <button onclick="scrollToSection('contact')">Contact Me</button>
+</section>
+
+<!-- CAREER OBJECTIVE -->
+<section class="glass" data-aos="fade-up">
+  <h2>Career Objective</h2>
+  <p>
+    Ambitious and driven commerce student pursuing B.Com from Delhi University and BBA in Digital Business & Entrepreneurship from IIM Bangalore. 
+    Strong interest in finance, stock markets, and business growth with hands-on experience in a family business and a developing startup.
+  </p>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <h2 data-aos="fade-up">Education</h2>
+
+  <div class="cards">
+
+    <div class="card" data-aos="zoom-in">
+      <h3>B.Com</h3>
+      <p>Delhi University</p>
+      <p><b>Status:</b> Pursuing</p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      <h3>BBA</h3>
+      <p>Digital Business & Entrepreneurship</p>
+      <p>IIM Bangalore</p>
+      <p><b>Status:</b> Pursuing</p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      <h3>Class 12</h3>
+      <p>Commerce Stream</p>
+      <p>St. Francis Inter College, Hathras</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- KEY SKILLS -->
+<section id="skills">
+  <h2 data-aos="fade-up">Key Skills</h2>
+
+  <div class="skill"><p>Financial Analysis</p><div class="bar"><span style="width:85%"></span></div></div>
+  <div class="skill"><p>Entrepreneurship</p><div class="bar"><span style="width:80%"></span></div></div>
+  <div class="skill"><p>Business Strategy</p><div class="bar"><span style="width:85%"></span></div></div>
+  <div class="skill"><p>Communication</p><div class="bar"><span style="width:90%"></span></div></div>
+  <div class="skill"><p>Problem Solving</p><div class="bar"><span style="width:85%"></span></div></div>
+  <div class="skill"><p>Leadership</p><div class="bar"><span style="width:90%"></span></div></div>
+
+</section>
+
+<!-- TECHNICAL SKILLS -->
+<section>
+  <h2 data-aos="fade-up">Technical Skills</h2>
+
+  <div class="cards">
+    <div class="card">MS Excel</div>
+    <div class="card">PowerPoint</div>
+    <div class="card">Tally (Basic)</div>
+    <div class="card">Python (Basic)</div>
+    <div class="card">Stock Market (Equity, ETFs)</div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2 data-aos="fade-up">Projects & Experience</h2>
+
+  <div class="cards">
+
+    <div class="card" data-aos="zoom-in">
+      <h3>Family Business</h3>
+      <p>
+        Managing operations, customer handling, and business improvement strategies.
+      </p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      <h3>Stock Market Analysis</h3>
+      <p>
+        Studied stock trends, performed analysis, and understood risk management strategies.
+      </p>
+    </div>
+
+    <div class="card" data-aos="zoom-in">
+      <h3>Startup (In Progress)</h3>
+      <p>
+        Working on idea validation, market research, and execution strategy.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- EXTRA -->
+<section id="extra">
+  <h2 data-aos="fade-up">Extra-Curricular Activities</h2>
+
+  <div class="cards">
+    <div class="card">State-Level Basketball Player</div>
+    <div class="card">House Captain (Leadership)</div>
+  </div>
+</section>
+
+<!-- STRENGTHS -->
+<section>
+  <h2 data-aos="fade-up">Strengths</h2>
+
+  <div class="cards">
+    <div class="card">Finance & Business Interest</div>
+    <div class="card">Entrepreneurial Mindset</div>
+    <div class="card">Confident Communicator</div>
+    <div class="card">Quick Learner</div>
+    <div class="card">Leadership</div>
+  </div>
+</section>
+
+<!-- PERSONAL DETAILS -->
+<section class="glass" data-aos="fade-up">
+  <h2>Personal Details</h2>
+  <p><b>Date of Birth:</b> 2005</p>
+  <p><b>Languages:</b> Hindi, English</p>
+  <p><b>Location:</b> Hathras, Uttar Pradesh</p>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="glass" data-aos="fade-up">
+  <h2>Contact</h2>
+  <p>📞 +91-7983998240</p>
+  <p>📧 tanmaysharmahts.20@gmail.com</p>
+
+</section>
+
+<footer>
+  <p>© 2026 Tanmay Sharma</p>
+</footer>
+
+<script src="script.js"></script>
+
+<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+<script src="https://cdn.jsdelivr.net/npm/tsparticles@2/tsparticles.bundle.min.js"></script>
+<script>
+tsParticles.load("tsparticles", {
+  particles: {
+    number: { value: 60 },
+    size: { value: 2 },
+    move: { speed: 1 },
+    links: { enable: true }
+  }
+});
+</script>
+
+</body>
+</html>
